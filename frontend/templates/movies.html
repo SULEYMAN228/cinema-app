@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фильмы</title>
+    <link rel="stylesheet" href="/frontend/css/style.css">
+</head>
+<body>
+    <header>
+        <a class="logo" href="movies.html">cinema<span>.app</span></a>
+
+        <nav>
+            <a href="register.html">Зарегистрироваться</a>
+            <a href="login.html">Войти</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="filter-section">
+            <form class="filter-form">
+                <div>
+                    <label for="genre">Жанр</label>
+                    <select name="genre" id="genre">
+                        <option value="">Все</option>
+                        <option value="1">Action</option>
+                        <option value="2">Comedy</option>
+                        <option value="3">Drama</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="age-rating">Возрастное ограничение</label>
+                    <select name="age-rating" id="age-rating">
+                        <option value="">Без ограничения</option>
+                        <option value="6">6+</option>
+                        <option value="12">12+</option>
+                        <option value="16">16+</option>
+                        <option value="18">18+</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="sort">Сортировка по цене</label>
+                    <select name="sort" id="sort">
+                        <option value="">Без сортировки</option>
+                        <option value="asc">По возрастанию</option>
+                        <option value="desc">По убыванию</option>
+                    </select>
+                </div>
+                <button>Применить</button>
+            </form>
+        </section>
+
+        <section class="movies-section">
+            <h2>Доступные фильмы</h2>
+            <div class="movie-grid">
+            </div>
+        </section>
+    </main>
+
+    <div class="dialog-area"></div>
+
+    <script src="/frontend/js/movies.js"></script>
+</body>
+</html>

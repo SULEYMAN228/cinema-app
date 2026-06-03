@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход</title>
+    <link rel="stylesheet" href="/frontend/css/style.css">
+</head>
+<body>
+    <header>
+        <a class="logo" href="movies.html">cinema<span>.app</span></a>
+
+        <nav>
+            <a href="register.html">Зарегистрироваться</a>
+            <a href="login.html">Войти</a>
+        </nav>
+    </header>
+
+    <main>
+        <form class="auth-form">
+            <div>
+                <label for="username">Username</label>
+                <input type="text" id="username" required min="5"> 
+            </div>
+            <div>
+                <label for="password">Password</label>
+                <input type="password" id="password" required min="6"> 
+            </div>
+            <p id="message"></p>
+            <button>Войти</button>
+        </form>
+    </main>
+    <script src="/frontend/js/login.js"></script>
+</body>
+</html>
